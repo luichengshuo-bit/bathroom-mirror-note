@@ -1,6 +1,6 @@
 import os
 
-SENTENCE = "Drink water. I love you, but you get weird when you're dehydrated and nobody has time for that."
+SENTENCE = "Drink some water. I love you, but you get feral when you're dehydrated and nobody has time to deal with your goblin phase today."
 
 def main():
     target_dir = "/output"
